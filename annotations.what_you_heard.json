@@ -1,0 +1,1006 @@
+{
+  "project": "what_you_heard",
+  "exportedAt": 1769088813329,
+  "version": 1,
+  "items": [
+    {
+      "id": "ann_mkot4oye_4emkegg0",
+      "project": "what_you_heard",
+      "author": {
+        "id": "local:local_95a0qqa27xc",
+        "label": "Performer"
+      },
+      "createdAt": 1769047372887,
+      "updatedAt": 1769048062814,
+      "scope": "shared",
+      "kind": "text",
+      "text": "What you heard \nwhile trying \nnot to listen...",
+      "style": {
+        "color": "rgba(255,255,255,0.9)",
+        "fontSize": 14
+      },
+      "anchor": {
+        "mode": "scroll",
+        "pageId": null,
+        "elementId": "scoreContainer",
+        "position": {
+          "playheadX": 0,
+          "scoreX": -338,
+          "scoreY": 278
+        },
+        "time": {
+          "stopwatch": "00:00"
+        }
+      },
+      "placement": {
+        "x": -13,
+        "y": 293,
+        "space": "score"
+      },
+      "_lastScreenX": 632,
+      "_lastScreenY": 288
+    },
+    {
+      "id": "ann_mkot6n70_uu4hr9e5",
+      "project": "what_you_heard",
+      "author": {
+        "id": "local:local_95a0qqa27xc",
+        "label": "Performer"
+      },
+      "createdAt": 1769047463916,
+      "updatedAt": 1769049062511,
+      "scope": "local",
+      "kind": "text",
+      "text": "A sound you \nassociate with \nbeing elsewhere...",
+      "style": {
+        "color": "rgba(255,255,255,0.9)",
+        "fontSize": 18
+      },
+      "anchor": {
+        "mode": "scroll",
+        "pageId": null,
+        "elementId": "scoreContainer",
+        "position": {
+          "playheadX": 0,
+          "scoreX": -163,
+          "scoreY": 367
+        },
+        "time": {
+          "stopwatch": "00:00"
+        }
+      },
+      "placement": {
+        "x": 48,
+        "y": 610,
+        "space": "score"
+      },
+      "_lastScreenX": 807,
+      "_lastScreenY": 377
+    },
+    {
+      "id": "ann_mkot8g2q_2hrikt2s",
+      "project": "what_you_heard",
+      "author": {
+        "id": "local:local_95a0qqa27xc",
+        "label": "Performer"
+      },
+      "createdAt": 1769047548002,
+      "updatedAt": 1769048324007,
+      "scope": "local",
+      "kind": "text",
+      "text": "A sound you’re \nno longer sure \nyou heard.",
+      "style": {
+        "color": "rgba(255,255,255,0.9)",
+        "fontSize": 18
+      },
+      "anchor": {
+        "mode": "scroll",
+        "pageId": null,
+        "elementId": "scoreContainer",
+        "position": {
+          "playheadX": 0,
+          "scoreX": -586,
+          "scoreY": 250
+        },
+        "time": {
+          "stopwatch": "00:00"
+        }
+      },
+      "placement": {
+        "x": 215,
+        "y": 351,
+        "space": "score"
+      },
+      "_lastScreenX": 384,
+      "_lastScreenY": 260
+    },
+    {
+      "id": "ann_mkotd8xx_a3hi10qq",
+      "project": "what_you_heard",
+      "author": {
+        "id": "local:local_95a0qqa27xc",
+        "label": "Performer"
+      },
+      "createdAt": 1769047772037,
+      "updatedAt": 1769048319351,
+      "scope": "local",
+      "kind": "text",
+      "text": "A chair scraping \nthe floor in \nthe next room.",
+      "style": {
+        "color": "rgba(255,255,255,0.9)",
+        "fontSize": 18
+      },
+      "anchor": {
+        "mode": "scroll",
+        "pageId": null,
+        "elementId": "scoreContainer",
+        "position": {
+          "playheadX": 0,
+          "scoreX": -401,
+          "scoreY": 438
+        },
+        "time": {
+          "stopwatch": "00:00"
+        }
+      },
+      "placement": {
+        "x": 430,
+        "y": 396,
+        "space": "score"
+      },
+      "_lastScreenX": 569,
+      "_lastScreenY": 448
+    },
+    {
+      "id": "ann_mkotedob_t211xhgm",
+      "project": "what_you_heard",
+      "author": {
+        "id": "local:local_95a0qqa27xc",
+        "label": "Performer"
+      },
+      "createdAt": 1769047824827,
+      "updatedAt": 1769048326007,
+      "scope": "local",
+      "kind": "text",
+      "text": "A distant sound \nfiltered through walls.",
+      "style": {
+        "color": "rgba(255,255,255,0.9)",
+        "fontSize": 12
+      },
+      "anchor": {
+        "mode": "scroll",
+        "pageId": null,
+        "elementId": "score",
+        "position": {
+          "playheadX": 274.7933333333348,
+          "scoreX": 257.8870849609375,
+          "scoreY": 381
+        },
+        "time": {
+          "stopwatch": "00:00"
+        }
+      },
+      "placement": {
+        "x": 178.8870849609375,
+        "y": 278,
+        "space": "score"
+      },
+      "_lastScreenX": 970,
+      "_lastScreenY": 391
+    },
+    {
+      "id": "ann_mkoth8n4_25ydgbwo",
+      "project": "what_you_heard",
+      "author": {
+        "id": "local:local_95a0qqa27xc",
+        "label": "Performer"
+      },
+      "createdAt": 1769047958272,
+      "updatedAt": 1769049061366,
+      "scope": "local",
+      "kind": "text",
+      "text": "A brief echo \nfrom an \nempty space.",
+      "style": {
+        "color": "rgba(255,255,255,0.9)",
+        "fontSize": 24
+      },
+      "anchor": {
+        "mode": "scroll",
+        "pageId": null,
+        "elementId": "score",
+        "position": {
+          "playheadX": 274.7933333333348,
+          "scoreX": 186.8870849609375,
+          "scoreY": 399
+        },
+        "time": {
+          "stopwatch": "00:00"
+        }
+      },
+      "placement": {
+        "x": 316.8870849609375,
+        "y": 611,
+        "space": "score"
+      },
+      "_lastScreenX": 899,
+      "_lastScreenY": 409
+    },
+    {
+      "id": "ann_mkotkddo_ad3whmjw",
+      "project": "what_you_heard",
+      "author": {
+        "id": "local:local_95a0qqa27xc",
+        "label": "Performer"
+      },
+      "createdAt": 1769048104381,
+      "updatedAt": 1769048109220,
+      "scope": "local",
+      "kind": "text",
+      "text": "A small sound made unintentionally.",
+      "style": {
+        "color": "rgba(255,255,255,0.9)",
+        "fontSize": 14
+      },
+      "anchor": {
+        "mode": "scroll",
+        "pageId": null,
+        "elementId": "scoreContainer",
+        "position": {
+          "playheadX": 274.7933333333348,
+          "scoreX": -90.1129150390625,
+          "scoreY": 141
+        },
+        "time": {
+          "stopwatch": "00:00"
+        }
+      },
+      "placement": {
+        "x": 382.8870849609375,
+        "y": 328,
+        "space": "score"
+      },
+      "_lastScreenX": 622,
+      "_lastScreenY": 151
+    },
+    {
+      "id": "ann_mkotl7pf_pp310cdp",
+      "project": "what_you_heard",
+      "author": {
+        "id": "local:local_95a0qqa27xc",
+        "label": "Performer"
+      },
+      "createdAt": 1769048143683,
+      "updatedAt": 1769049305264,
+      "scope": "local",
+      "kind": "text",
+      "text": "Plastic crinkling once, then not again.",
+      "style": {
+        "color": "rgba(255,255,255,0.9)",
+        "fontSize": 15
+      },
+      "anchor": {
+        "mode": "scroll",
+        "pageId": null,
+        "elementId": "score",
+        "position": {
+          "playheadX": 274.7933333333348,
+          "scoreX": 17.8870849609375,
+          "scoreY": 150
+        },
+        "time": {
+          "stopwatch": "00:00"
+        }
+      },
+      "placement": {
+        "x": 131.8870849609375,
+        "y": 507,
+        "space": "score"
+      },
+      "_lastScreenX": 730,
+      "_lastScreenY": 160
+    },
+    {
+      "id": "ann_mkotmi5u_6z5d9u2q",
+      "project": "what_you_heard",
+      "author": {
+        "id": "local:local_95a0qqa27xc",
+        "label": "Performer"
+      },
+      "createdAt": 1769048203890,
+      "updatedAt": 1769048321095,
+      "scope": "local",
+      "kind": "text",
+      "text": "A cable lightly tapping the table.",
+      "style": {
+        "color": "rgba(255,255,255,0.9)",
+        "fontSize": 14
+      },
+      "anchor": {
+        "mode": "scroll",
+        "pageId": null,
+        "elementId": "score",
+        "position": {
+          "playheadX": 274.7933333333348,
+          "scoreX": 125.8870849609375,
+          "scoreY": 252
+        },
+        "time": {
+          "stopwatch": "00:00"
+        }
+      },
+      "placement": {
+        "x": -67.1129150390625,
+        "y": 398,
+        "space": "score"
+      },
+      "_lastScreenX": 838,
+      "_lastScreenY": 262
+    },
+    {
+      "id": "ann_mkotondk_90cxhawn",
+      "project": "what_you_heard",
+      "author": {
+        "id": "local:local_95a0qqa27xc",
+        "label": "Performer"
+      },
+      "createdAt": 1769048303960,
+      "updatedAt": 1769049349895,
+      "scope": "local",
+      "kind": "text",
+      "text": "The sound of paper \nrustling close \nto your ear.",
+      "style": {
+        "color": "rgba(255,255,255,0.9)",
+        "fontSize": 11
+      },
+      "anchor": {
+        "mode": "scroll",
+        "pageId": null,
+        "elementId": "score",
+        "position": {
+          "playheadX": 274.7933333333348,
+          "scoreX": 92.8870849609375,
+          "scoreY": 170
+        },
+        "time": {
+          "stopwatch": "00:00"
+        }
+      },
+      "placement": {
+        "x": 361.8870849609375,
+        "y": 184,
+        "space": "score"
+      },
+      "_lastScreenX": 805,
+      "_lastScreenY": 180
+    },
+    {
+      "id": "ann_mkotr21x_cb14md3r",
+      "project": "what_you_heard",
+      "author": {
+        "id": "local:local_95a0qqa27xc",
+        "label": "Performer"
+      },
+      "createdAt": 1769048416293,
+      "updatedAt": 1769048418396,
+      "scope": "local",
+      "kind": "text",
+      "text": "Someone turning \na page too slowly.",
+      "style": {
+        "color": "rgba(255,255,255,0.9)",
+        "fontSize": 10
+      },
+      "anchor": {
+        "mode": "scroll",
+        "pageId": null,
+        "elementId": "scoreContainer",
+        "position": {
+          "playheadX": 274.7933333333348,
+          "scoreX": -20.1129150390625,
+          "scoreY": 134
+        },
+        "time": {
+          "stopwatch": "00:00"
+        }
+      },
+      "placement": {
+        "x": 39.8870849609375,
+        "y": 213,
+        "space": "score"
+      },
+      "_lastScreenX": 692,
+      "_lastScreenY": 144
+    },
+    {
+      "id": "ann_mkotsjc4_68c9z059",
+      "project": "what_you_heard",
+      "author": {
+        "id": "local:local_95a0qqa27xc",
+        "label": "Performer"
+      },
+      "createdAt": 1769048485348,
+      "updatedAt": 1769049327400,
+      "scope": "local",
+      "kind": "text",
+      "text": "rustle",
+      "style": {
+        "color": "rgba(255,255,255,0.9)",
+        "fontSize": 22
+      },
+      "anchor": {
+        "mode": "scroll",
+        "pageId": null,
+        "elementId": "scoreContainer",
+        "position": {
+          "playheadX": 274.7933333333348,
+          "scoreX": -61.1129150390625,
+          "scoreY": 142
+        },
+        "time": {
+          "stopwatch": "00:00"
+        }
+      },
+      "placement": {
+        "x": -61.1129150390625,
+        "y": 142,
+        "space": "score"
+      },
+      "_lastScreenX": 651,
+      "_lastScreenY": 152
+    },
+    {
+      "id": "ann_mkotsuar_j4eto1sf",
+      "project": "what_you_heard",
+      "author": {
+        "id": "local:local_95a0qqa27xc",
+        "label": "Performer"
+      },
+      "createdAt": 1769048499555,
+      "updatedAt": 1769048499555,
+      "scope": "local",
+      "kind": "text",
+      "text": "scrape",
+      "style": {
+        "color": "rgba(255,255,255,0.9)",
+        "fontSize": 16
+      },
+      "anchor": {
+        "mode": "scroll",
+        "pageId": null,
+        "elementId": "score",
+        "position": {
+          "playheadX": 274.7933333333348,
+          "scoreX": 106.8870849609375,
+          "scoreY": 140
+        },
+        "time": {
+          "stopwatch": "00:00"
+        }
+      },
+      "placement": {
+        "x": 106.8870849609375,
+        "y": 140,
+        "space": "score"
+      },
+      "_lastScreenX": 819,
+      "_lastScreenY": 150
+    },
+    {
+      "id": "ann_mkott2pv_bjh0awo3",
+      "project": "what_you_heard",
+      "author": {
+        "id": "local:local_95a0qqa27xc",
+        "label": "Performer"
+      },
+      "createdAt": 1769048510467,
+      "updatedAt": 1769048510467,
+      "scope": "local",
+      "kind": "text",
+      "text": "tap",
+      "style": {
+        "color": "rgba(255,255,255,0.9)",
+        "fontSize": 16
+      },
+      "anchor": {
+        "mode": "scroll",
+        "pageId": null,
+        "elementId": "score",
+        "position": {
+          "playheadX": 274.7933333333348,
+          "scoreX": 189.8870849609375,
+          "scoreY": 109
+        },
+        "time": {
+          "stopwatch": "00:00"
+        }
+      },
+      "placement": {
+        "x": 189.8870849609375,
+        "y": 109,
+        "space": "score"
+      },
+      "_lastScreenX": 902,
+      "_lastScreenY": 119
+    },
+    {
+      "id": "ann_mkottjwy_7xuu135b",
+      "project": "what_you_heard",
+      "author": {
+        "id": "local:local_95a0qqa27xc",
+        "label": "Performer"
+      },
+      "createdAt": 1769048532754,
+      "updatedAt": 1769048532754,
+      "scope": "local",
+      "kind": "text",
+      "text": "crinkle",
+      "style": {
+        "color": "rgba(255,255,255,0.9)",
+        "fontSize": 24
+      },
+      "anchor": {
+        "mode": "scroll",
+        "pageId": null,
+        "elementId": "score",
+        "position": {
+          "playheadX": 274.7933333333348,
+          "scoreX": 253.8870849609375,
+          "scoreY": 159
+        },
+        "time": {
+          "stopwatch": "00:00"
+        }
+      },
+      "placement": {
+        "x": 253.8870849609375,
+        "y": 159,
+        "space": "score"
+      },
+      "_lastScreenX": 966,
+      "_lastScreenY": 169
+    },
+    {
+      "id": "ann_mkotu93d_ihkkv7rz",
+      "project": "what_you_heard",
+      "author": {
+        "id": "local:local_95a0qqa27xc",
+        "label": "Performer"
+      },
+      "createdAt": 1769048565385,
+      "updatedAt": 1769048568009,
+      "scope": "local",
+      "kind": "text",
+      "text": "hum",
+      "style": {
+        "color": "rgba(255,255,255,0.9)",
+        "fontSize": 28
+      },
+      "anchor": {
+        "mode": "scroll",
+        "pageId": null,
+        "elementId": "score",
+        "position": {
+          "playheadX": 274.7933333333348,
+          "scoreX": 7.8870849609375,
+          "scoreY": 100
+        },
+        "time": {
+          "stopwatch": "00:00"
+        }
+      },
+      "placement": {
+        "x": -112.1129150390625,
+        "y": 250,
+        "space": "score"
+      },
+      "_lastScreenX": 720,
+      "_lastScreenY": 110
+    },
+    {
+      "id": "ann_mkoturch_ol24xlsf",
+      "project": "what_you_heard",
+      "author": {
+        "id": "local:local_95a0qqa27xc",
+        "label": "Performer"
+      },
+      "createdAt": 1769048589041,
+      "updatedAt": 1769048592105,
+      "scope": "local",
+      "kind": "text",
+      "text": "hiss",
+      "style": {
+        "color": "rgba(255,255,255,0.9)",
+        "fontSize": 32
+      },
+      "anchor": {
+        "mode": "scroll",
+        "pageId": null,
+        "elementId": "score",
+        "position": {
+          "playheadX": 274.7933333333348,
+          "scoreX": 17.8870849609375,
+          "scoreY": 96
+        },
+        "time": {
+          "stopwatch": "00:00"
+        }
+      },
+      "placement": {
+        "x": 367.8870849609375,
+        "y": 262,
+        "space": "score"
+      },
+      "_lastScreenX": 730,
+      "_lastScreenY": 106
+    },
+    {
+      "id": "ann_mkotva60_hdc7555s",
+      "project": "what_you_heard",
+      "author": {
+        "id": "local:local_95a0qqa27xc",
+        "label": "Performer"
+      },
+      "createdAt": 1769048613432,
+      "updatedAt": 1769048617232,
+      "scope": "local",
+      "kind": "text",
+      "text": "murmer",
+      "style": {
+        "color": "rgba(255,255,255,0.9)",
+        "fontSize": 18
+      },
+      "anchor": {
+        "mode": "scroll",
+        "pageId": null,
+        "elementId": "score",
+        "position": {
+          "playheadX": 274.7933333333348,
+          "scoreX": 37.8870849609375,
+          "scoreY": 109
+        },
+        "time": {
+          "stopwatch": "00:00"
+        }
+      },
+      "placement": {
+        "x": -9.1129150390625,
+        "y": 465,
+        "space": "score"
+      },
+      "_lastScreenX": 750,
+      "_lastScreenY": 119
+    },
+    {
+      "id": "ann_mkotw987_k55snq51",
+      "project": "what_you_heard",
+      "author": {
+        "id": "local:local_95a0qqa27xc",
+        "label": "Performer"
+      },
+      "createdAt": 1769048658871,
+      "updatedAt": 1769049064438,
+      "scope": "local",
+      "kind": "text",
+      "text": "scuff",
+      "style": {
+        "color": "rgba(255,255,255,0.9)",
+        "fontSize": 22
+      },
+      "anchor": {
+        "mode": "scroll",
+        "pageId": null,
+        "elementId": "score",
+        "position": {
+          "playheadX": 274.7933333333348,
+          "scoreX": 28.8870849609375,
+          "scoreY": 113
+        },
+        "time": {
+          "stopwatch": "00:00"
+        }
+      },
+      "placement": {
+        "x": -67.1129150390625,
+        "y": 558,
+        "space": "score"
+      },
+      "_lastScreenX": 741,
+      "_lastScreenY": 123
+    },
+    {
+      "id": "ann_mkotxggu_es64eszv",
+      "project": "what_you_heard",
+      "author": {
+        "id": "local:local_95a0qqa27xc",
+        "label": "Performer"
+      },
+      "createdAt": 1769048714910,
+      "updatedAt": 1769048723046,
+      "scope": "local",
+      "kind": "text",
+      "text": "thud",
+      "style": {
+        "color": "rgba(255,255,255,0.9)",
+        "fontSize": 45
+      },
+      "anchor": {
+        "mode": "scroll",
+        "pageId": null,
+        "elementId": "score",
+        "position": {
+          "playheadX": 274.7933333333348,
+          "scoreX": 14.8870849609375,
+          "scoreY": 95
+        },
+        "time": {
+          "stopwatch": "00:00"
+        }
+      },
+      "placement": {
+        "x": -203.1129150390625,
+        "y": 342,
+        "space": "score"
+      },
+      "_lastScreenX": 727,
+      "_lastScreenY": 105
+    },
+    {
+      "id": "ann_mkoty051_ba2hwldi",
+      "project": "what_you_heard",
+      "author": {
+        "id": "local:local_95a0qqa27xc",
+        "label": "Performer"
+      },
+      "createdAt": 1769048740405,
+      "updatedAt": 1769048980456,
+      "scope": "local",
+      "kind": "text",
+      "text": "creak",
+      "style": {
+        "color": "rgba(255,255,255,0.9)",
+        "fontSize": 55
+      },
+      "anchor": {
+        "mode": "scroll",
+        "pageId": null,
+        "elementId": "scoreContainer",
+        "position": {
+          "playheadX": 274.7933333333348,
+          "scoreX": -98.1129150390625,
+          "scoreY": 528
+        },
+        "time": {
+          "stopwatch": "00:00"
+        }
+      },
+      "placement": {
+        "x": 373.8870849609375,
+        "y": 79,
+        "space": "score"
+      },
+      "_lastScreenX": 614,
+      "_lastScreenY": 538
+    },
+    {
+      "id": "ann_mkotyz6s_ufx23zrc",
+      "project": "what_you_heard",
+      "author": {
+        "id": "local:local_95a0qqa27xc",
+        "label": "Performer"
+      },
+      "createdAt": 1769048785828,
+      "updatedAt": 1769048791748,
+      "scope": "local",
+      "kind": "text",
+      "text": "clack",
+      "style": {
+        "color": "rgba(255,255,255,0.9)",
+        "fontSize": 34
+      },
+      "anchor": {
+        "mode": "scroll",
+        "pageId": null,
+        "elementId": "score",
+        "position": {
+          "playheadX": 274.7933333333348,
+          "scoreX": 51.8870849609375,
+          "scoreY": 117
+        },
+        "time": {
+          "stopwatch": "00:00"
+        }
+      },
+      "placement": {
+        "x": 487.8870849609375,
+        "y": 232,
+        "space": "score"
+      },
+      "_lastScreenX": 764,
+      "_lastScreenY": 127
+    },
+    {
+      "id": "ann_mkotzjt8_wcvnmfxl",
+      "project": "what_you_heard",
+      "author": {
+        "id": "local:local_95a0qqa27xc",
+        "label": "Performer"
+      },
+      "createdAt": 1769048812556,
+      "updatedAt": 1769048812556,
+      "scope": "local",
+      "kind": "text",
+      "text": "tone",
+      "style": {
+        "color": "rgba(255,255,255,0.9)",
+        "fontSize": 24
+      },
+      "anchor": {
+        "mode": "scroll",
+        "pageId": null,
+        "elementId": "scoreContainer",
+        "position": {
+          "playheadX": 274.7933333333348,
+          "scoreX": -33.1129150390625,
+          "scoreY": 56
+        },
+        "time": {
+          "stopwatch": "00:00"
+        }
+      },
+      "placement": {
+        "x": -33.1129150390625,
+        "y": 56,
+        "space": "score"
+      },
+      "_lastScreenX": 679,
+      "_lastScreenY": 66
+    },
+    {
+      "id": "ann_mkou026r_b5693ft5",
+      "project": "what_you_heard",
+      "author": {
+        "id": "local:local_95a0qqa27xc",
+        "label": "Performer"
+      },
+      "createdAt": 1769048836371,
+      "updatedAt": 1769048840507,
+      "scope": "local",
+      "kind": "text",
+      "text": "noise",
+      "style": {
+        "color": "rgba(255,255,255,0.9)",
+        "fontSize": 36
+      },
+      "anchor": {
+        "mode": "scroll",
+        "pageId": null,
+        "elementId": "scoreContainer",
+        "position": {
+          "playheadX": 274.7933333333348,
+          "scoreX": -114.1129150390625,
+          "scoreY": 100
+        },
+        "time": {
+          "stopwatch": "00:00"
+        }
+      },
+      "placement": {
+        "x": 115.8870849609375,
+        "y": 39,
+        "space": "score"
+      },
+      "_lastScreenX": 598,
+      "_lastScreenY": 110
+    },
+    {
+      "id": "ann_mkou0w5e_d7i2n9bg",
+      "project": "what_you_heard",
+      "author": {
+        "id": "local:local_95a0qqa27xc",
+        "label": "Performer"
+      },
+      "createdAt": 1769048875202,
+      "updatedAt": 1769049310520,
+      "scope": "local",
+      "kind": "text",
+      "text": "drip drip drip...",
+      "style": {
+        "color": "rgba(255,255,255,0.9)",
+        "fontSize": 14
+      },
+      "anchor": {
+        "mode": "scroll",
+        "pageId": null,
+        "elementId": "scoreContainer",
+        "position": {
+          "playheadX": 274.7933333333348,
+          "scoreX": -199.1129150390625,
+          "scoreY": 499
+        },
+        "time": {
+          "stopwatch": "00:00"
+        }
+      },
+      "placement": {
+        "x": -144.1129150390625,
+        "y": 683,
+        "space": "score"
+      },
+      "_lastScreenX": 513,
+      "_lastScreenY": 509
+    },
+    {
+      "id": "ann_mkou22zt_gre22m3p",
+      "project": "what_you_heard",
+      "author": {
+        "id": "local:local_95a0qqa27xc",
+        "label": "Performer"
+      },
+      "createdAt": 1769048930729,
+      "updatedAt": 1769048933241,
+      "scope": "local",
+      "kind": "text",
+      "text": "settle",
+      "style": {
+        "color": "rgba(255,255,255,0.9)",
+        "fontSize": 18
+      },
+      "anchor": {
+        "mode": "scroll",
+        "pageId": null,
+        "elementId": "scoreContainer",
+        "position": {
+          "playheadX": 274.7933333333348,
+          "scoreX": -282.1129150390625,
+          "scoreY": 225
+        },
+        "time": {
+          "stopwatch": "00:00"
+        }
+      },
+      "placement": {
+        "x": -174.1129150390625,
+        "y": 190,
+        "space": "score"
+      },
+      "_lastScreenX": 430,
+      "_lastScreenY": 235
+    },
+    {
+      "id": "ann_mkou2o5c_ulsgb3sp",
+      "project": "what_you_heard",
+      "author": {
+        "id": "local:local_95a0qqa27xc",
+        "label": "Performer"
+      },
+      "createdAt": 1769048958144,
+      "updatedAt": 1769048972576,
+      "scope": "local",
+      "kind": "text",
+      "text": "shift",
+      "style": {
+        "color": "rgba(255,255,255,0.9)",
+        "fontSize": 24
+      },
+      "anchor": {
+        "mode": "scroll",
+        "pageId": null,
+        "elementId": "scoreContainer",
+        "position": {
+          "playheadX": 274.7933333333348,
+          "scoreX": -200.1129150390625,
+          "scoreY": 278
+        },
+        "time": {
+          "stopwatch": "00:00"
+        }
+      },
+      "placement": {
+        "x": 505.8870849609375,
+        "y": 176,
+        "space": "score"
+      },
+      "_lastScreenX": 512,
+      "_lastScreenY": 288
+    }
+  ]
+}
