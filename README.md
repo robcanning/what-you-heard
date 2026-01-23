@@ -19,15 +19,7 @@ The work may be performed solo or by multiple performers simultaneously. In all 
 
 ## Textual Prompts as Sound Score
 
-The primary notational material of *What You Heard* consists of short textual prompts positioned freely on a scroll- or page-based score surface. These prompts may take several forms, for example:
-
-> *The sound of paper rustling close to your ear.*  
-> *A chair scraping the floor in the next room.*  
-> *A sound you’re no longer sure you heard.*  
-> *drip drip drip…*  
-> *hum*  
-> *hiss*  
-> *murmur*
+The primary notational material of *What You Heard* consists of short textual prompts positioned freely on a scroll- or page-based score surface. 
 
 Some prompts appear descriptive, others evocative or situational; onomatopoetic cues occupy a middle ground in which language already sounds. In practice, these distinctions collapse. Even the most specific descriptions rely on memory and prediction, while evocative cues imply particular sonic contours.
 
