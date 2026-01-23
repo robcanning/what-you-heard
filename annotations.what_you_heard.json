@@ -1,6 +1,6 @@
 {
   "project": "what_you_heard",
-  "exportedAt": 1769088813329,
+  "exportedAt": 1769128333628,
   "version": 1,
   "items": [
     {
@@ -11,9 +11,9 @@
         "label": "Performer"
       },
       "createdAt": 1769047372887,
-      "updatedAt": 1769048062814,
+      "updatedAt": 1769127275282,
       "scope": "shared",
-      "kind": "text",
+      "kind": "trigger",
       "text": "What you heard \nwhile trying \nnot to listen...",
       "style": {
         "color": "rgba(255,255,255,0.9)",
@@ -33,12 +33,23 @@
         }
       },
       "placement": {
-        "x": -13,
-        "y": 293,
+        "x": 1426,
+        "y": 373,
         "space": "score"
       },
       "_lastScreenX": 632,
-      "_lastScreenY": 288
+      "_lastScreenY": 288,
+      "trigger": {
+        "type": "audio",
+        "source": {
+          "mode": "file",
+          "path": "noise/noise.wav"
+        },
+        "playback": {
+          "order": "shuffle",
+          "gain": 1
+        }
+      }
     },
     {
       "id": "ann_mkot6n70_uu4hr9e5",
@@ -48,7 +59,7 @@
         "label": "Performer"
       },
       "createdAt": 1769047463916,
-      "updatedAt": 1769049062511,
+      "updatedAt": 1769127284233,
       "scope": "local",
       "kind": "text",
       "text": "A sound you \nassociate with \nbeing elsewhere...",
@@ -70,8 +81,8 @@
         }
       },
       "placement": {
-        "x": 48,
-        "y": 610,
+        "x": 1454,
+        "y": 462,
         "space": "score"
       },
       "_lastScreenX": 807,
@@ -85,7 +96,7 @@
         "label": "Performer"
       },
       "createdAt": 1769047548002,
-      "updatedAt": 1769048324007,
+      "updatedAt": 1769127290305,
       "scope": "local",
       "kind": "text",
       "text": "A sound you’re \nno longer sure \nyou heard.",
@@ -107,8 +118,8 @@
         }
       },
       "placement": {
-        "x": 215,
-        "y": 351,
+        "x": 1263,
+        "y": 386,
         "space": "score"
       },
       "_lastScreenX": 384,
@@ -122,7 +133,7 @@
         "label": "Performer"
       },
       "createdAt": 1769047772037,
-      "updatedAt": 1769048319351,
+      "updatedAt": 1769127297329,
       "scope": "local",
       "kind": "text",
       "text": "A chair scraping \nthe floor in \nthe next room.",
@@ -144,8 +155,8 @@
         }
       },
       "placement": {
-        "x": 430,
-        "y": 396,
+        "x": 1370,
+        "y": 97,
         "space": "score"
       },
       "_lastScreenX": 569,
@@ -159,7 +170,7 @@
         "label": "Performer"
       },
       "createdAt": 1769047824827,
-      "updatedAt": 1769048326007,
+      "updatedAt": 1769127222795,
       "scope": "local",
       "kind": "text",
       "text": "A distant sound \nfiltered through walls.",
@@ -181,8 +192,8 @@
         }
       },
       "placement": {
-        "x": 178.8870849609375,
-        "y": 278,
+        "x": 1294.8870849609375,
+        "y": 265,
         "space": "score"
       },
       "_lastScreenX": 970,
@@ -196,7 +207,7 @@
         "label": "Performer"
       },
       "createdAt": 1769047958272,
-      "updatedAt": 1769049061366,
+      "updatedAt": 1769127302761,
       "scope": "local",
       "kind": "text",
       "text": "A brief echo \nfrom an \nempty space.",
@@ -218,8 +229,8 @@
         }
       },
       "placement": {
-        "x": 316.8870849609375,
-        "y": 611,
+        "x": 1618.8870849609375,
+        "y": 626,
         "space": "score"
       },
       "_lastScreenX": 899,
@@ -233,7 +244,7 @@
         "label": "Performer"
       },
       "createdAt": 1769048104381,
-      "updatedAt": 1769048109220,
+      "updatedAt": 1769127257090,
       "scope": "local",
       "kind": "text",
       "text": "A small sound made unintentionally.",
@@ -255,8 +266,8 @@
         }
       },
       "placement": {
-        "x": 382.8870849609375,
-        "y": 328,
+        "x": 1468.8870849609375,
+        "y": 219,
         "space": "score"
       },
       "_lastScreenX": 622,
@@ -270,7 +281,7 @@
         "label": "Performer"
       },
       "createdAt": 1769048143683,
-      "updatedAt": 1769049305264,
+      "updatedAt": 1769127277338,
       "scope": "local",
       "kind": "text",
       "text": "Plastic crinkling once, then not again.",
@@ -292,8 +303,8 @@
         }
       },
       "placement": {
-        "x": 131.8870849609375,
-        "y": 507,
+        "x": 1637.8870849609375,
+        "y": 564,
         "space": "score"
       },
       "_lastScreenX": 730,
@@ -307,9 +318,9 @@
         "label": "Performer"
       },
       "createdAt": 1769048203890,
-      "updatedAt": 1769048321095,
+      "updatedAt": 1769127247026,
       "scope": "local",
-      "kind": "text",
+      "kind": "trigger",
       "text": "A cable lightly tapping the table.",
       "style": {
         "color": "rgba(255,255,255,0.9)",
@@ -329,12 +340,23 @@
         }
       },
       "placement": {
-        "x": -67.1129150390625,
-        "y": 398,
+        "x": 1311.8870849609375,
+        "y": 799,
         "space": "score"
       },
       "_lastScreenX": 838,
-      "_lastScreenY": 262
+      "_lastScreenY": 262,
+      "trigger": {
+        "type": "audio",
+        "source": {
+          "mode": "file",
+          "path": ""
+        },
+        "playback": {
+          "order": "shuffle",
+          "gain": 1
+        }
+      }
     },
     {
       "id": "ann_mkotondk_90cxhawn",
@@ -344,7 +366,7 @@
         "label": "Performer"
       },
       "createdAt": 1769048303960,
-      "updatedAt": 1769049349895,
+      "updatedAt": 1769127235803,
       "scope": "local",
       "kind": "text",
       "text": "The sound of paper \nrustling close \nto your ear.",
@@ -366,8 +388,8 @@
         }
       },
       "placement": {
-        "x": 361.8870849609375,
-        "y": 184,
+        "x": 1300.8870849609375,
+        "y": 200,
         "space": "score"
       },
       "_lastScreenX": 805,
@@ -381,7 +403,7 @@
         "label": "Performer"
       },
       "createdAt": 1769048416293,
-      "updatedAt": 1769048418396,
+      "updatedAt": 1769127285969,
       "scope": "local",
       "kind": "text",
       "text": "Someone turning \na page too slowly.",
@@ -403,8 +425,8 @@
         }
       },
       "placement": {
-        "x": 39.8870849609375,
-        "y": 213,
+        "x": 1482.8870849609375,
+        "y": 282,
         "space": "score"
       },
       "_lastScreenX": 692,
@@ -418,9 +440,9 @@
         "label": "Performer"
       },
       "createdAt": 1769048485348,
-      "updatedAt": 1769049327400,
+      "updatedAt": 1769127249218,
       "scope": "local",
-      "kind": "text",
+      "kind": "trigger",
       "text": "rustle",
       "style": {
         "color": "rgba(255,255,255,0.9)",
@@ -440,12 +462,23 @@
         }
       },
       "placement": {
-        "x": -61.1129150390625,
-        "y": 142,
+        "x": 1438.8870849609375,
+        "y": 567,
         "space": "score"
       },
       "_lastScreenX": 651,
-      "_lastScreenY": 152
+      "_lastScreenY": 152,
+      "trigger": {
+        "type": "audioPool",
+        "source": {
+          "mode": "directory",
+          "path": "noise/noise.wav"
+        },
+        "playback": {
+          "order": "shuffle",
+          "gain": 1
+        }
+      }
     },
     {
       "id": "ann_mkotsuar_j4eto1sf",
@@ -455,7 +488,7 @@
         "label": "Performer"
       },
       "createdAt": 1769048499555,
-      "updatedAt": 1769048499555,
+      "updatedAt": 1769127304507,
       "scope": "local",
       "kind": "text",
       "text": "scrape",
@@ -477,8 +510,8 @@
         }
       },
       "placement": {
-        "x": 106.8870849609375,
-        "y": 140,
+        "x": 1360.8870849609375,
+        "y": 330,
         "space": "score"
       },
       "_lastScreenX": 819,
@@ -492,7 +525,7 @@
         "label": "Performer"
       },
       "createdAt": 1769048510467,
-      "updatedAt": 1769048510467,
+      "updatedAt": 1769127225428,
       "scope": "local",
       "kind": "text",
       "text": "tap",
@@ -514,8 +547,8 @@
         }
       },
       "placement": {
-        "x": 189.8870849609375,
-        "y": 109,
+        "x": 1333.8870849609375,
+        "y": 494,
         "space": "score"
       },
       "_lastScreenX": 902,
@@ -529,7 +562,7 @@
         "label": "Performer"
       },
       "createdAt": 1769048532754,
-      "updatedAt": 1769048532754,
+      "updatedAt": 1769127229211,
       "scope": "local",
       "kind": "text",
       "text": "crinkle",
@@ -551,8 +584,8 @@
         }
       },
       "placement": {
-        "x": 253.8870849609375,
-        "y": 159,
+        "x": 1320.8870849609375,
+        "y": 614,
         "space": "score"
       },
       "_lastScreenX": 966,
@@ -566,9 +599,9 @@
         "label": "Performer"
       },
       "createdAt": 1769048565385,
-      "updatedAt": 1769048568009,
+      "updatedAt": 1769127292977,
       "scope": "local",
-      "kind": "text",
+      "kind": "trigger",
       "text": "hum",
       "style": {
         "color": "rgba(255,255,255,0.9)",
@@ -588,12 +621,34 @@
         }
       },
       "placement": {
-        "x": -112.1129150390625,
-        "y": 250,
+        "x": 1840.8870849609375,
+        "y": 467,
         "space": "score"
       },
       "_lastScreenX": 720,
-      "_lastScreenY": 110
+      "_lastScreenY": 110,
+      "trigger": {
+        "type": "audioImpulse",
+        "source": {
+          "mode": "directory",
+          "path": "noise"
+        },
+        "playback": {
+          "order": "random",
+          "gain": 1,
+          "pan": 0,
+          "pitch": 1,
+          "loop": 1,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "toggle": false
+        },
+        "impulse": {
+          "rate": 16,
+          "jitter": 0,
+          "poly": 6
+        }
+      }
     },
     {
       "id": "ann_mkoturch_ol24xlsf",
@@ -603,9 +658,9 @@
         "label": "Performer"
       },
       "createdAt": 1769048589041,
-      "updatedAt": 1769048592105,
+      "updatedAt": 1769127231131,
       "scope": "local",
-      "kind": "text",
+      "kind": "trigger",
       "text": "hiss",
       "style": {
         "color": "rgba(255,255,255,0.9)",
@@ -625,12 +680,29 @@
         }
       },
       "placement": {
-        "x": 367.8870849609375,
-        "y": 262,
+        "x": 1350.8870849609375,
+        "y": 727,
         "space": "score"
       },
       "_lastScreenX": 730,
-      "_lastScreenY": 106
+      "_lastScreenY": 106,
+      "trigger": {
+        "type": "audioPool",
+        "source": {
+          "mode": "directory",
+          "path": "noise"
+        },
+        "playback": {
+          "order": "shuffle",
+          "gain": 1,
+          "pan": 0,
+          "pitch": 1,
+          "loop": 1,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "toggle": false
+        }
+      }
     },
     {
       "id": "ann_mkotva60_hdc7555s",
@@ -640,7 +712,7 @@
         "label": "Performer"
       },
       "createdAt": 1769048613432,
-      "updatedAt": 1769048617232,
+      "updatedAt": 1769127307217,
       "scope": "local",
       "kind": "text",
       "text": "murmer",
@@ -662,8 +734,8 @@
         }
       },
       "placement": {
-        "x": -9.1129150390625,
-        "y": 465,
+        "x": 1857.8870849609375,
+        "y": 688,
         "space": "score"
       },
       "_lastScreenX": 750,
@@ -677,9 +749,9 @@
         "label": "Performer"
       },
       "createdAt": 1769048658871,
-      "updatedAt": 1769049064438,
+      "updatedAt": 1769127300929,
       "scope": "local",
-      "kind": "text",
+      "kind": "trigger",
       "text": "scuff",
       "style": {
         "color": "rgba(255,255,255,0.9)",
@@ -699,12 +771,23 @@
         }
       },
       "placement": {
-        "x": -67.1129150390625,
-        "y": 558,
+        "x": 1488.8870849609375,
+        "y": 672,
         "space": "score"
       },
       "_lastScreenX": 741,
-      "_lastScreenY": 123
+      "_lastScreenY": 123,
+      "trigger": {
+        "type": "audio",
+        "source": {
+          "mode": "file",
+          "path": "noise/noise.wav"
+        },
+        "playback": {
+          "order": "shuffle",
+          "gain": 1
+        }
+      }
     },
     {
       "id": "ann_mkotxggu_es64eszv",
@@ -714,9 +797,9 @@
         "label": "Performer"
       },
       "createdAt": 1769048714910,
-      "updatedAt": 1769048723046,
+      "updatedAt": 1769127279121,
       "scope": "local",
-      "kind": "text",
+      "kind": "trigger",
       "text": "thud",
       "style": {
         "color": "rgba(255,255,255,0.9)",
@@ -736,12 +819,29 @@
         }
       },
       "placement": {
-        "x": -203.1129150390625,
-        "y": 342,
+        "x": 1615.8870849609375,
+        "y": 125,
         "space": "score"
       },
       "_lastScreenX": 727,
-      "_lastScreenY": 105
+      "_lastScreenY": 105,
+      "trigger": {
+        "type": "audio",
+        "source": {
+          "mode": "file",
+          "path": "noise/noise.wav"
+        },
+        "playback": {
+          "order": "shuffle",
+          "gain": 1,
+          "pan": 1,
+          "pitch": 0.25,
+          "loop": 1,
+          "fadeIn": 0.7,
+          "fadeOut": 0.55,
+          "toggle": false
+        }
+      }
     },
     {
       "id": "ann_mkoty051_ba2hwldi",
@@ -751,7 +851,7 @@
         "label": "Performer"
       },
       "createdAt": 1769048740405,
-      "updatedAt": 1769048980456,
+      "updatedAt": 1769127272322,
       "scope": "local",
       "kind": "text",
       "text": "creak",
@@ -773,8 +873,8 @@
         }
       },
       "placement": {
-        "x": 373.8870849609375,
-        "y": 79,
+        "x": 1616.8870849609375,
+        "y": 295,
         "space": "score"
       },
       "_lastScreenX": 614,
@@ -788,7 +888,7 @@
         "label": "Performer"
       },
       "createdAt": 1769048785828,
-      "updatedAt": 1769048791748,
+      "updatedAt": 1769127273810,
       "scope": "local",
       "kind": "text",
       "text": "clack",
@@ -810,8 +910,8 @@
         }
       },
       "placement": {
-        "x": 487.8870849609375,
-        "y": 232,
+        "x": 1678.8870849609375,
+        "y": 481,
         "space": "score"
       },
       "_lastScreenX": 764,
@@ -825,7 +925,7 @@
         "label": "Performer"
       },
       "createdAt": 1769048812556,
-      "updatedAt": 1769048812556,
+      "updatedAt": 1769127295833,
       "scope": "local",
       "kind": "text",
       "text": "tone",
@@ -847,8 +947,8 @@
         }
       },
       "placement": {
-        "x": -33.1129150390625,
-        "y": 56,
+        "x": 1800.8870849609375,
+        "y": 171,
         "space": "score"
       },
       "_lastScreenX": 679,
@@ -862,7 +962,7 @@
         "label": "Performer"
       },
       "createdAt": 1769048836371,
-      "updatedAt": 1769048840507,
+      "updatedAt": 1769127227315,
       "scope": "local",
       "kind": "text",
       "text": "noise",
@@ -884,8 +984,8 @@
         }
       },
       "placement": {
-        "x": 115.8870849609375,
-        "y": 39,
+        "x": 1301.8870849609375,
+        "y": 543,
         "space": "score"
       },
       "_lastScreenX": 598,
@@ -899,7 +999,7 @@
         "label": "Performer"
       },
       "createdAt": 1769048875202,
-      "updatedAt": 1769049310520,
+      "updatedAt": 1769127288497,
       "scope": "local",
       "kind": "text",
       "text": "drip drip drip...",
@@ -921,8 +1021,8 @@
         }
       },
       "placement": {
-        "x": -144.1129150390625,
-        "y": 683,
+        "x": 1777.8870849609375,
+        "y": 255,
         "space": "score"
       },
       "_lastScreenX": 513,
@@ -936,7 +1036,7 @@
         "label": "Performer"
       },
       "createdAt": 1769048930729,
-      "updatedAt": 1769048933241,
+      "updatedAt": 1769127258634,
       "scope": "local",
       "kind": "text",
       "text": "settle",
@@ -958,8 +1058,8 @@
         }
       },
       "placement": {
-        "x": -174.1129150390625,
-        "y": 190,
+        "x": 1717.8870849609375,
+        "y": 402,
         "space": "score"
       },
       "_lastScreenX": 430,
@@ -973,7 +1073,7 @@
         "label": "Performer"
       },
       "createdAt": 1769048958144,
-      "updatedAt": 1769048972576,
+      "updatedAt": 1769127244194,
       "scope": "local",
       "kind": "text",
       "text": "shift",
@@ -995,8 +1095,8 @@
         }
       },
       "placement": {
-        "x": 505.8870849609375,
-        "y": 176,
+        "x": 1372.8870849609375,
+        "y": 665,
         "space": "score"
       },
       "_lastScreenX": 512,
